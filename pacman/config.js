@@ -1,5 +1,7 @@
+//Pacman configuration
+
 let pacmanconfig = {
-  radius: 10,
+  radius: 16,
   color: "red",
   direction: {
     right: {
@@ -29,6 +31,7 @@ let pacmanconfig = {
   },
 };
 
+
 let mouthOpen = true;
 let changeDirection = false;
 let lastToggle = performance.now();
@@ -41,3 +44,6 @@ let opentop = pacmanconfig.direction.right.opentop;
 let shuttop = pacmanconfig.direction.right.shuttop;
 let openbottom = pacmanconfig.direction.right.openbottom;
 let shutbottom = pacmanconfig.direction.right.shutbottom;
+
+
+
