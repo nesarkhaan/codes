@@ -1,0 +1,31 @@
+<html>
+  <head>
+    <title>Animation</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="config.js"></script>
+    <script src="grid.js"></script>
+    <script src="drawing.js"></script>
+    <script src="pacman.js"></script>
+  </head>
+  <body>
+    <h1>Animation</h1>
+    <canvas id="asteroids" width="400" height="400"></canvas>
+    <script>
+      const canvas = document.getElementById("asteroids");
+      const context = canvas.getContext("2d");
+      context.strokeStyle = "white";
+      context.lineWidth = 1.5;
+
+      function frame(now) {
+        const dt = (now - lastTime) / 1000;
+        lastTime = now;
+
+        update(now, dt);
+        draw(context);
+        requestAnimationFrame(frame);
+      }
+
+      requestAnimationFrame(frame);
+    </script>
+  </body>
+</html>
